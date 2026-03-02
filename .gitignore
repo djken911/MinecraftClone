@@ -1,0 +1,13 @@
+# Godot
+.godot/
+*.uid
+
+# Build
+build/
+
+# Export presets (contains local paths)
+export_presets.cfg
+
+# OS
+.DS_Store
+Thumbs.db
